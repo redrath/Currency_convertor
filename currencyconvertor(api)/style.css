@@ -1,0 +1,44 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: yellow;
+}
+.container{
+    background-color: rgb(51, 173, 133);
+    padding: 25px;
+    border-radius: 10px;
+}
+.inputdiv,.outputdiv{
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-between;
+}
+.equivalent{
+    text-align: center;
+    margin-top: 30px;
+    font-size: larger;
+}
+.rsbox{
+    outline: none;
+    border: none;
+    width: 30%;
+    text-align: left;
+    font-size: larger;
+    border-radius: 5px;
+    padding: 5px;
+}
+#inselect,#outselect{
+    width: 30%;
+    font-size: larger;
+    padding: 5px;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+}
